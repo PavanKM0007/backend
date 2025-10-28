@@ -27,3 +27,4 @@ Write-Host "   ✅ Provide connection details" -ForegroundColor White
 Write-Host "`n🚀 Ready to add database? Run: railway login" -ForegroundColor Green
 
 
+

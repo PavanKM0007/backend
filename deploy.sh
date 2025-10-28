@@ -26,3 +26,4 @@ echo "🌐 Your backend URL will be shown above"
 echo "📝 Update your frontend's REACT_APP_API_URL with the Railway URL"
 
 
+
