@@ -10,5 +10,4 @@ restartPolicyType = "on_failure"
 
 [env]
 PORT = "8000"
-DATABASE_URL = "sqlite:///./gch_backend.db"
 SECRET_KEY = "your-production-secret-key-change-this"
