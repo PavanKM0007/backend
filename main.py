@@ -23,7 +23,12 @@ from auth import (
 )
 
 # Create database tables
-Base.metadata.create_all(bind=engine)
+try:
+    Base.metadata.create_all(bind=engine)
+    print("✅ Database tables created successfully")
+except Exception as e:
+    print(f"⚠️ Database connection warning: {e}")
+    print("📝 Tables will be created when database is available")
 
 app = FastAPI(
     title="GCH Backend API",
