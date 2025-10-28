@@ -74,3 +74,5 @@ railway up
 - Change SECRET_KEY in production
 - Use Railway's PostgreSQL for production database
 - Enable HTTPS (Railway provides this automatically)
+
+

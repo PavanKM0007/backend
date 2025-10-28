@@ -26,3 +26,5 @@ railway up
 Write-Host "✅ Deployment complete!" -ForegroundColor Green
 Write-Host "🌐 Your backend URL will be shown above" -ForegroundColor Cyan
 Write-Host "📝 Update your frontend's REACT_APP_API_URL with the Railway URL" -ForegroundColor Yellow
+
+

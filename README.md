@@ -86,3 +86,4 @@ The backend is configured to work with the React frontend running on:
 - http://localhost:5173 (Vite default)
 
 CORS is configured to allow these origins for development.
+

@@ -34,3 +34,4 @@ class FormSubmission(Base):
     # Foreign key to user (optional - forms can be submitted by non-registered users)
     user_id = Column(Integer, ForeignKey("users.id"), nullable=True)
     user = relationship("User", back_populates="form_submissions")
+
